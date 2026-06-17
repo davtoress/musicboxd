@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MusicBoxd</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- CABEÇALHO -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">MusicBoxd</a>
+    <nav class="header-nav d-none d-md-flex">
+      <a href="#destaques">Destaques</a>
+      <a href="#albums">Álbuns</a>
+      <a href="#sobre">Sobre</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- SEÇÃO 1: CARROSEL DE DESTAQUES (Bootstrap Carousel) -->
+  <section class="container my-5" id="destaques">
+    <h2 class="section-title mb-3">Itens em Destaque</h2>
+
+    <div id="carouselDestaques" class="carousel slide">
+      <div class="carousel-indicators" id="carousel-indicators"></div>
+      <div class="carousel-inner" id="carousel-inner"></div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselDestaques" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselDestaques" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Próximo</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 2: GRID DE CARDS (Bootstrap Grid Cards) -->
+  <section class="container my-5" id="albums">
+    <h2 class="section-title mb-3">Todos os Álbuns</h2>
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4" id="cards-container"></div>
+  </section>
+
+  <!-- SEÇÃO 3: INFORMAÇÕES DO ALUNO -->
+  <section class="container my-5" id="sobre">
+    <h2 class="section-title mb-3">Informações do(a) Aluno(a)</h2>
+    <div class="sobre-box">
+      <div class="sobre-texto">
+        <h5>Sobre</h5>
+        <p>O MusicBoxd é uma plataforma de avaliação de álbuns musicais criada como projeto acadêmico. Explore, descubra e registre os álbuns que marcaram sua vida.</p>
+      </div>
+      <div class="sobre-divider"></div>
+      <div class="autoria">
+        <p class="autoria-label">Autoria</p>
+        <div class="autoria-row">
+          <span class="autoria-avatar">👤</span>
+          <div>
+            <p><strong>Aluno:</strong> Davi Emanuel de Sá Torres</p>
+            <p><strong>Curso:</strong> Sistemas de Informação</p>
+            <p><strong>Turno:</strong> Noite</p>
+          </div>
+        </div>
+        <div class="social-links mt-2">
+          <span>Redes Sociais:</span>
+          <a href="#" aria-label="Facebook">📘</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container d-flex justify-content-between align-items-center">
+    <span class="logo">MusicBoxd</span>
+    <span class="footer-copy">© 2025 — Todos os direitos reservados</span>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
